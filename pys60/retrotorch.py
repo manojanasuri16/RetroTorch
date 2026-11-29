@@ -13,7 +13,7 @@ import e32
 import graphics
 import key_codes
 
-VERSION = u"1.4.0"  # single source of truth: build_sis.sh reads this
+VERSION = u"1.4.1"  # single source of truth: build_sis.sh reads this
 APP = u"RetroTorch"
 
 _LOGFILE = None

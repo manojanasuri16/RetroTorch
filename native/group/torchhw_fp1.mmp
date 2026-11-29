@@ -11,7 +11,7 @@
 // the imports resolve on Symbian OS 9.2.
 TARGET          torchhw_fp1.pyd
 TARGETTYPE      dll
-UID             0x1000008d 0xE7A3D5C6
+UID             0x1000008d 0xE7A3D5F6
 // A PYD needs at least the capabilities of the app that loads it.
 CAPABILITY      LocalServices NetworkServices ReadUserData WriteUserData UserEnvironment
 VENDORID        0
